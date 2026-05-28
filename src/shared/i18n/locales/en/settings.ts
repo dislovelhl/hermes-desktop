@@ -101,7 +101,8 @@ export default {
   modeLocal: "Local",
   modeRemote: "Remote",
   modeLocalHint: "Using ACGS Agent installed on this device",
-  modeRemoteHint: "Connect to an ACGS Agent API server on your network or cloud",
+  modeRemoteHint:
+    "Connect to an ACGS Agent API server on your network or cloud",
   remoteUrl: "Remote URL",
   remoteUrlHint:
     "The ACGS Agent API server URL (must expose /health and /v1/chat/completions)",

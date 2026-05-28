@@ -1248,11 +1248,11 @@ export function buildCredentialPoolEntry(
   const baseUrl = canonicalProviderBaseUrl(provider) || "";
   // Next priority — pool entries are sorted ascending, so a new entry
   // appended at the end gets the highest priority value.
-  const nextPriority =
-    existingEntries.reduce(
-      (max, e) => (typeof e.priority === "number" ? Math.max(max, e.priority + 1) : max),
-      0,
-    );
+  const nextPriority = existingEntries.reduce(
+    (max, e) =>
+      typeof e.priority === "number" ? Math.max(max, e.priority + 1) : max,
+    0,
+  );
   return {
     id: cryptoRandomId(),
     label: label.trim() || `Key ${existingEntries.length + 1}`,

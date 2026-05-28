@@ -90,8 +90,9 @@ if (typeof window.hermesAPI === "undefined") {
               margin: "0 0 24px 0",
             }}
           >
-            This application is designed to run inside the <strong>ACGS Agent</strong> container. It
-            cannot be accessed directly via a standard web browser as it requires Electron-level
+            This application is designed to run inside the{" "}
+            <strong>ACGS Agent</strong> container. It cannot be accessed
+            directly via a standard web browser as it requires Electron-level
             system access.
           </p>
 
@@ -107,10 +108,15 @@ if (typeof window.hermesAPI === "undefined") {
               lineHeight: "1.5",
             }}
           >
-            <span style={{ fontWeight: 600, color: "#006acd" }}>How to launch:</span>
+            <span style={{ fontWeight: 600, color: "#006acd" }}>
+              How to launch:
+            </span>
             <ul style={{ margin: "8px 0 0 0", paddingLeft: "20px" }}>
               <li style={{ marginBottom: "6px" }}>Close this browser tab.</li>
-              <li style={{ marginBottom: "6px" }}>Run the companion app from your terminal inside the hermes-desktop directory:</li>
+              <li style={{ marginBottom: "6px" }}>
+                Run the companion app from your terminal inside the
+                hermes-desktop directory:
+              </li>
               <code
                 style={{
                   display: "block",
@@ -140,4 +146,3 @@ if (typeof window.hermesAPI === "undefined") {
     </StrictMode>,
   );
 }
-

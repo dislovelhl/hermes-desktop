@@ -26,7 +26,8 @@ export default {
   useExistingBtn: "Use an existing installation",
   useExistingHint:
     "Select the folder that holds your existing ACGS Agent installation (the one containing the hermes-agent folder).",
-  useExistingInvalid: "No usable ACGS Agent installation was found in that folder.",
+  useExistingInvalid:
+    "No usable ACGS Agent installation was found in that folder.",
   useExistingDone:
     "Existing installation set — quit and reopen ACGS Agent to apply it.",
   useExistingQuitBtn: "Quit ACGS Agent",

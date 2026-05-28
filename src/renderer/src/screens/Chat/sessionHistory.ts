@@ -161,7 +161,11 @@ function mergeDbMetadataIntoStreamed(
   const s = streamed as ChatBubbleMessage;
   const d = db as ChatBubbleMessage;
   // Attachments from the DB that the stream didn't deliver.
-  if (d.attachments && d.attachments.length > 0 && (!s.attachments || s.attachments.length === 0)) {
+  if (
+    d.attachments &&
+    d.attachments.length > 0 &&
+    (!s.attachments || s.attachments.length === 0)
+  ) {
     return { ...s, attachments: d.attachments };
   }
   return s;
