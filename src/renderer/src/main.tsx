@@ -90,7 +90,7 @@ if (typeof window.hermesAPI === "undefined") {
               margin: "0 0 24px 0",
             }}
           >
-            This application is designed to run inside the <strong>Hermes Desktop</strong> container. It
+            This application is designed to run inside the <strong>ACGS Agent</strong> container. It
             cannot be accessed directly via a standard web browser as it requires Electron-level
             system access.
           </p>

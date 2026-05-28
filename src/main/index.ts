@@ -447,7 +447,7 @@ function setupIPC(): void {
         event.sender.send("install-progress", {
           step: 1,
           totalSteps: 1,
-          title: "Updating remote Hermes Agent",
+          title: "Updating remote ACGS Agent",
           detail: "Running hermes update over SSH...",
           log: "Running hermes update over SSH...\n",
         });
@@ -851,7 +851,7 @@ function setupIPC(): void {
                 .trim()
                 .slice(0, 80);
               new Notification({
-                title: "Hermes Agent",
+                title: "ACGS Agent",
                 body: preview || "Response ready",
               }).show();
             }
@@ -863,7 +863,7 @@ function setupIPC(): void {
             // Notify on error too if window not focused
             if (mainWindow && !mainWindow.isFocused()) {
               new Notification({
-                title: "Hermes Agent — Error",
+                title: "ACGS Agent — Error",
                 body: error.slice(0, 100),
               }).show();
             }
@@ -1630,7 +1630,7 @@ function buildMenu(): void {
       label: "Help",
       submenu: [
         {
-          label: "Hermes Agent on GitHub",
+          label: "ACGS Agent on GitHub",
           click: (): void => {
             openExternalUrl("https://github.com/NousResearch/hermes-agent/");
           },
@@ -1749,7 +1749,7 @@ if (process.env.ENABLE_CDP === "1") {
 }
 
 app.whenReady().then(() => {
-  app.name = "Hermes";
+  app.name = "ACGS Agent";
   electronApp.setAppUserModelId("com.nousresearch.hermes");
 
   app.on("browser-window-created", (_, window) => {
