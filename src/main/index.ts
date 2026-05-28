@@ -1739,6 +1739,8 @@ function setupUpdater(): void {
 // ENABLE_CDP=1 (with optional CDP_PORT, default 9222) before
 // launching `npm run dev` to expose the renderer for Playwright
 // attach. Off by default — no effect on normal dev or prod builds.
+app.disableHardwareAcceleration();
+
 if (process.env.ENABLE_CDP === "1") {
   app.commandLine.appendSwitch(
     "remote-debugging-port",
